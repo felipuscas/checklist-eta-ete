@@ -1,1 +1,1 @@
-Envie todos os arquivos para a raiz do GitHub. Botão Limpar tudo apaga identificação, respostas, observações, planos e fotos após confirmação.
+Extraia o ZIP e envie TODOS os arquivos para a raiz do repositório no GitHub. O index.html deve ficar visível na página principal.
