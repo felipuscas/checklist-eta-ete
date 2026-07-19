@@ -1,0 +1,1 @@
+Envie todos os arquivos para a raiz do GitHub. Botão Limpar tudo apaga identificação, respostas, observações, planos e fotos após confirmação.
